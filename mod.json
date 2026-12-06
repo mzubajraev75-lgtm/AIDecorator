@@ -1,8 +1,7 @@
 {
 	"geode": "4.0.0",
 	"gd": {
-		"android32": "2.2074",
-		"android64": "2.2074"
+		"android": "2.2074"
 	},
 	"id": "yourname.ai-decorator",
 	"name": "AI Decorator",
