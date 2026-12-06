@@ -1,0 +1,31 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"android32": "2.2074",
+		"android64": "2.2074"
+	},
+	"id": "yourname.ai-decorator",
+	"name": "AI Decorator",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "ИИ декорирует уровень в редакторе.",
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "Anthropic API Key",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Модель",
+			"default": "claude-sonnet-5-5"
+		},
+		"max-objects": {
+			"type": "int",
+			"name": "Макс. объектов",
+			"default": 1500,
+			"min": 100,
+			"max": 5000
+		}
+	}
+}
